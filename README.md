@@ -1,8 +1,22 @@
 # MNIST Digit Classification with PyTorch
 
+**Live demo:** https://ataturhan21.github.io/MNIST-Digit-Classification-PyTorch/ (a recorded run)
+
+Each claim and its proof: [What is proven](docs/what-is-proven.md).
+
 A notebook for Kaggle's Digit Recognizer competition. It reads labeled and unlabeled pixel CSV files, trains a fully connected PyTorch classifier, and exports submission predictions.
 
 **[Open the notebook](mnist_digit_classification.ipynb)** · **[Dependencies](requirements.txt)**
+
+## Start with 1 command
+
+```bash
+git clone https://github.com/ataturhan21/MNIST-Digit-Classification-PyTorch.git
+cd MNIST-Digit-Classification-PyTorch
+./start.sh
+```
+
+It needs only [uv](https://docs.astral.sh/uv/getting-started/installation/). It runs the notebook's own cells on 1,797 small digit images from scikit-learn, so no Kaggle account is needed.
 
 ## Model and workflow
 
@@ -45,7 +59,7 @@ Download `train.csv` and `test.csv` from the competition and put them in a `data
 
 The notebook seeds NumPy and PyTorch and uses a fixed validation split. Saved metadata records Python 3.10.14, but the dependency list is unpinned; record the package versions used for a new run. Seeds do not guarantee identical results across every platform or package version.
 
-The notebook is committed without saved outputs, so no validation accuracy or leaderboard score is reported here. Run it to produce the per-epoch training loss, validation loss and validation accuracy.
+The notebook is committed without saved outputs, so no validation accuracy or leaderboard score on the Kaggle data is reported here. Run it to produce the per-epoch training loss, validation loss and validation accuracy.
 
 ## Reliability checks
 
